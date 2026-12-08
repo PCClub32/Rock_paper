@@ -5,7 +5,7 @@ import time
 st.title("(☞ﾟヮﾟ)☞Rock,Paper,Scissors")
 st.write("Choose your move and play aganist the computer")
 #Store the possible choice
-choices=["rock","paper","scissor"]
+choices=["👊","✋","✌"]
 if "player_score" not in st.session_state:
     st.session_state.player_score=0
 if "computer_score" not in st.session_state:
@@ -30,11 +30,11 @@ if st.button("play"):
     
     #YOU NEED TO DISPLAY COMPUTER CHOICE HERE...
     
-    if ((player_choice=="" and computer_choice=="")
+    if ((player_choice=="👊" and computer_choice=="✌")
          or
-         (player_choice=="" and computer_choice=="")
+         (player_choice=="✋" and computer_choice=="👊")
          or
-         (player_choice=="" and computer_choice=="")):
+         (player_choice=="✌" and computer_choice=="✋")):
          st.success("U WIN")
     elif player_choice==computer_choice:
           st.info("DRAW")
